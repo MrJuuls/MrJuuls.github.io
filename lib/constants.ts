@@ -1,5 +1,6 @@
 export const GITHUB_URL = 'https://github.com/MrJuuls';
-export const LINKEDIN_URL = 'https://www.linkedin.com/company/jvt-software';
+/* Persoonlijk LinkedIn-profiel van Julius. */
+export const LINKEDIN_URL = 'https://www.linkedin.com/in/juliusvantol/';
 
 /* Hoofdsite van JVT Software; de nav linkt hier als gewone externe link
    naartoe. */

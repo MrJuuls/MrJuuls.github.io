@@ -43,12 +43,11 @@ export default function HomePage() {
             <div className="max-w-3xl flex flex-col gap-6 text-xl sm:text-2xl text-text leading-relaxed tracking-[-0.01em]">
               <p>
                 I&apos;m Julius, a third-year Game Development student at
-                the HvA and the person behind JVT Software and JVT Studios.
+                the HvA and the person behind JVT Studios.
               </p>
               <p>
-                By day I build AI agents and automations for entrepreneurs. In
-                the evening I work on games, prototypes and things I just want to
-                make.
+                Next to my studies I work on games, prototypes and things I
+                just want to make.
               </p>
               <p>
                 I&apos;m open to freelance work, collaborations and internships.
