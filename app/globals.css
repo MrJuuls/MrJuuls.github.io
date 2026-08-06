@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  /* Goud als accent. Spaarzaam gebruiken: een of twee accenten per sectie,
+     nooit als achtergrond. */
+  --color-gold:       #C9A84C;
+  --color-gold-hover: #B8963A;
+
+  /* JVT Studios, donkere wereld — het enige thema van deze site. De waarden
+     komen een-op-een uit de --color-studios-* set van jvtsoftware.com. */
+  --color-bg:         #0D0D0D;
+  --color-surface:    #141412;
+  --color-text:       #F8F6F1;
+  --color-text-muted: #8A8A80;
+  --color-border:     rgba(248, 246, 241, 0.14);
+  --color-accent:       var(--color-gold);
+  --color-accent-hover: var(--color-gold-hover);
+  /* Donkere tekst op goud, wit haalt op #C9A84C het contrast niet */
+  --color-on-accent:    #14140F;
+
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+}
