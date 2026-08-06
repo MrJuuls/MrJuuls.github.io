@@ -2,10 +2,9 @@
 
 import Link from 'next/link';
 import { useState } from 'react';
-import { SOFTWARE_URL, STUDIOS_NAV_LINKS } from '@/lib/constants';
+import { STUDIOS_NAV_LINKS } from '@/lib/constants';
 
-/* Eén wereld: de donkere Studios-identiteit met Work en About. Rechts een
-   gewone externe link terug naar de Software-hoofdsite. */
+/* De donkere Studios-identiteit met Work en About. */
 export default function Nav() {
   const [menuOpen, setMenuOpen] = useState(false);
   const sluit = () => setMenuOpen(false);
@@ -33,16 +32,6 @@ export default function Nav() {
               {link.label}
             </Link>
           ))}
-        </div>
-
-        {/* Terug naar de Software-hoofdsite */}
-        <div className="hidden md:flex">
-          <a
-            href={SOFTWARE_URL}
-            className="text-sm text-text-muted hover:text-text transition-colors duration-150"
-          >
-            ← Software
-          </a>
         </div>
 
         {/* Mobiele menu-knop */}
@@ -75,13 +64,6 @@ export default function Nav() {
               {link.label}
             </Link>
           ))}
-          <a
-            href={SOFTWARE_URL}
-            className="text-sm text-text-muted hover:text-text transition-colors py-2"
-            onClick={sluit}
-          >
-            ← Software
-          </a>
         </div>
       )}
     </nav>
